@@ -3,18 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="" href="">
 </head>
 <body>
-     <input type="search" placeholder="Add Something...">
-     <button type="submit">add</button>
-     <div>
-        <div>
-            <input type="checkbox">
-            <span>eat</span>
-        </div>
 
-        <div>del</div>
-     </div>
+    <div class="inner-background">
+        <h1 class="title">To-do List</h1>
+        <div class="search-bar">
+            <input type="text" placeholder="Add something" class="text-bar">
+            <button class="add-button">Add Item</button>
+        </div>
+        <div class="list">
+            <div class="list-item">
+                <div>
+                    <input type="checkbox" name="" id="">
+                    <span class="item-text">Eating</span>
+                </div>
+                <span class="del">del</span>
+            </div>
+
+            <div class="list-item">
+                <div>
+                    <input type="checkbox" name="" id="">
+                    <span class="item-text">Eating</span>
+                </div>
+                <span class="del">del</span>
+            </div>
+
+            <div class="list-item">
+                <div>
+                    <input type="checkbox" name="" id="">
+                    <span>Eating</span>
+                </div>
+                <span class="del">del</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

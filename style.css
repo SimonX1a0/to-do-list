@@ -1,0 +1,75 @@
+body{
+    background: linear-gradient(to right, #57aae1, #702fe0);
+    display: flex;
+
+}
+
+.inner-background{
+    background-color: #fff;
+    margin: 40px auto 0px auto;
+    width: 90%;
+    height: 500px;
+    border-radius: 10px;
+    min-width: 460px;
+}
+
+.title{
+    text-align: center;
+}
+
+.search-bar{
+    width: 450px;
+    height: 50px;
+    margin: 0px auto;
+    display: flex;
+}
+
+.text-bar{
+    width:300px;
+    height: 30px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border: solid 1px #000;
+    margin: 0px;
+    padding: 1px 10px;
+    box-sizing: content-box;
+}
+
+.add-button{
+    background: linear-gradient(to right, #57aae1, #8042eb);
+    color:#fff;
+    width: 100px;
+    height:30px;
+    border: solid 1px #000;
+    border-left: 0px;
+    padding: 1px 2px;
+    margin: 0px;
+    box-sizing: content-box;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    cursor: pointer;
+}
+
+
+.list-item{
+    margin: 15px auto;
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+    height: 30px;
+    line-height: 30px;
+    border-radius: 14px;
+    border: solid 1px #000;
+    padding: 0px 10px;
+    box-shadow: 2px 2px 3px #cbc7c7;
+    text-decoration: line-through;
+}
+
+.del{
+    color: red;
+    opacity: 0.5;
+}
+
+.item-text{
+    opacity: 0.5;
+}

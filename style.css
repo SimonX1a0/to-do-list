@@ -62,14 +62,18 @@ body{
     border: solid 1px #000;
     padding: 0px 10px;
     box-shadow: 2px 2px 3px #cbc7c7;
+
+}
+
+.completed{
     text-decoration: line-through;
 }
 
 .del{
     color: red;
-    opacity: 0.5;
+    user-select: none;
+    cursor: pointer;
 }
 
 .item-text{
-    opacity: 0.5;
 }

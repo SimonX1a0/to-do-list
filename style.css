@@ -25,14 +25,24 @@ body{
 }
 
 .text-bar{
+    box-sizing: border-box;
     width:300px;
     height: 30px;
     border-top-left-radius: 5px;
     border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 0px;
+    border-top-right-radius: 0px;
     border: solid 1px #000;
     margin: 0px;
     padding: 1px 10px;
-    box-sizing: content-box;
+}
+
+.text-bar:focus{
+    box-sizing: border-box;
+    border-bottom-right-radius: 0px;
+    border-top-right-radius: 0px;
+    border: solid 2px black;
+    outline: none;
 }
 
 .add-button{
@@ -44,7 +54,7 @@ body{
     border-left: 0px;
     padding: 1px 2px;
     margin: 0px;
-    box-sizing: content-box;
+    box-sizing: border-box;
     border-top-right-radius: 5px;
     border-bottom-right-radius: 5px;
     cursor: pointer;

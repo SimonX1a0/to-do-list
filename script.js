@@ -1,41 +1,38 @@
-const addButton = document.querySelector(".add-button");
 const textBar = document.querySelector(".text-bar");
+const addButton = document.querySelector(".add-button");
 const list = document.querySelector(".list");
 
 function addItem(){
-  const text = textBar.value.trim();
+    let str = textBar.value.trim();
+    if(str === ""){
+        return;
+    }
+    textBar.value = "";
 
-  if(text === ""){
-    return;
-  }
+    const listItem = document.createElement("div");
+    
+    listItem.innerHTML = `
+        <div>
+            <input type="checkbox" class="checkbox">
+            <span>${str}</span>
+        </div>
+        <span class="del">del</span>
+    `;
 
-  const listItem = document.createElement("div");
-  listItem.classList.add("list-item");
+    listItem.classList.add("list-item");
+    list.prepend(listItem);
 
-  listItem.innerHTML = `
-  <div>
-    <input type="checkbox" name="done" class="done">
-    <span class="item-text">${text}</span>
-  </div>
-  <span class="del">del</span>
-  `;
 
-  list.prepend(listItem);
+    const checkBox = listItem.querySelector(".checkbox");
+    checkBox.addEventListener("change", checked);
 
-  textBar.value = "";
-
-  const del = listItem.querySelector(".del");
-  del.addEventListener("click", ()=>listItem.remove());
-
-  const check = listItem.querySelector(".done");
-  check.addEventListener("change", checked);
+    const del = listItem.querySelector(".del");
+   del.addEventListener("click", ()=>{listItem.remove()});
 }
 
 function checked(){
-  const itemText = this.nextElementSibling;
-  itemText.classList.toggle("completed", this.checked);
-  const parent = this.parentElement;
-  parent.classList.toggle("opaque", this.checked);
+    const itemText = this.nextElementSibling;
+    itemText.classList.toggle("completed");
 }
 
 addButton.addEventListener("click", addItem);

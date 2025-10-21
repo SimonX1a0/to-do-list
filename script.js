@@ -36,3 +36,8 @@ function checked(){
 }
 
 addButton.addEventListener("click", addItem);
+textBar.addEventListener("keydown", (event)=>{
+    if(event.key === "Enter"){
+        addItem();
+    }
+});

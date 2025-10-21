@@ -20,7 +20,7 @@ function addItem(){
   <span class="del">del</span>
   `;
 
-  list.appendChild(listItem);
+  list.prepend(listItem);
 
   textBar.value = "";
 
